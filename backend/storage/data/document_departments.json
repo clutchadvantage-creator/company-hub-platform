@@ -1,0 +1,58 @@
+[
+  {
+    "id": "document-department-safety",
+    "title": "Safety",
+    "description": "JSAs, incident procedures, training acknowledgements, and shop-floor safety references in one place.",
+    "sortOrder": 0,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  {
+    "id": "document-department-human-resources",
+    "title": "Human Resources",
+    "description": "Employee handbook, benefits information, onboarding paperwork, and people-process documents.",
+    "sortOrder": 1,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  {
+    "id": "document-department-production",
+    "title": "Production",
+    "description": "Standard work, setup guides, travelers, and production support documents for daily operations.",
+    "sortOrder": 2,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  {
+    "id": "document-department-maintenance",
+    "title": "Maintenance",
+    "description": "Preventive maintenance schedules, repair history, equipment logs, and request workflows.",
+    "sortOrder": 3,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  {
+    "id": "document-department-quality",
+    "title": "Quality",
+    "description": "Inspection criteria, corrective action references, quality forms, and process control documents.",
+    "sortOrder": 4,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  {
+    "id": "document-department-engineering",
+    "title": "Engineering",
+    "description": "Print references, process notes, change requests, and technical support documentation.",
+    "sortOrder": 5,
+    "createdAt": "",
+    "updatedAt": ""
+  },
+  {
+    "id": "document-department-management",
+    "title": "Management",
+    "description": "Policy updates, leadership communications, KPI support documents, and operational alignment materials.",
+    "sortOrder": 6,
+    "createdAt": "",
+    "updatedAt": ""
+  }
+]

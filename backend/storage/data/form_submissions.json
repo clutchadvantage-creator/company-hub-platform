@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "submittedAt": "2026-06-22T11:34:59",
+    "updatedAt": "2026-06-22T11:56:06",
+    "status": "Completed",
+    "formType": "Time Off Request",
+    "category": "Human Resources",
+    "employeeName": "John Peabody",
+    "department": "Production",
+    "data": {
+      "employeeName": "John Peabody",
+      "department": "Production",
+      "startDate": "2026-06-22",
+      "endDate": "2026-06-24",
+      "reason": "Time Off",
+      "formType": "Time Off Request"
+    },
+    "createdBy": "John Peabody",
+    "updatedBy": "Seth Lumley",
+    "acknowledged": true,
+    "acknowledgedAt": "2026-06-22T11:56:06",
+    "acknowledgedBy": "Seth Lumley",
+    "previewText": "Time Off"
+  },
+  {
+    "id": 2,
+    "submittedAt": "2026-06-22T11:59:24",
+    "updatedAt": "2026-06-22T12:42:55",
+    "status": "In Review",
+    "acknowledged": true,
+    "acknowledgedAt": "2026-06-22T11:59:52",
+    "acknowledgedBy": "Seth Lumley",
+    "formType": "Maintenance Request",
+    "category": "Maintenance",
+    "employeeName": "Seth Lumley",
+    "department": "Production",
+    "previewText": "Bay 1",
+    "data": {
+      "formType": "Maintenance Request",
+      "employeeName": "Seth Lumley",
+      "department": "Production",
+      "equipment": "HEM Saw",
+      "location": "Bay 1",
+      "problemDescription": "Hydraulic Leak on clamp"
+    },
+    "createdBy": "Seth Lumley",
+    "updatedBy": "Seth Lumley"
+  },
+  {
+    "id": 3,
+    "submittedAt": "2026-06-30T14:43:43",
+    "updatedAt": "2026-06-30T14:44:37",
+    "status": "In Review",
+    "acknowledged": true,
+    "acknowledgedAt": "2026-06-30T14:44:35",
+    "acknowledgedBy": "Seth Lumley",
+    "formType": "Job Opening Application",
+    "category": "Human Resources",
+    "employeeName": "Runt",
+    "department": "Production",
+    "previewText": "I know saws",
+    "data": {
+      "formType": "Job Opening Application",
+      "applicationDate": "2026-06-30",
+      "employeeName": "Runt",
+      "currentPosition": "Programmer",
+      "department": "Production",
+      "fitReason": "I know saws",
+      "additionalNotes": "He is OK.",
+      "openingTitle": "Saw Operator",
+      "openingDepartment": "Production",
+      "openingLocation": "Springfield",
+      "openingShift": "1st"
+    },
+    "createdBy": "Runt",
+    "updatedBy": "Seth Lumley"
+  }
+]

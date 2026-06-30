@@ -1,0 +1,39 @@
+{
+  "daysWithoutIncident": "109",
+  "lastSafetyMeeting": "5/18/2026",
+  "nextSafetyMeeting": "6/25/2026",
+  "currentSafetyAlert": "Construction of new addition is going on right now, be careful around the area.",
+  "announcements": [
+    "This is the new company internal web app for documents and information.",
+    "Safety Meeting 6/25/2026 @ 4:00 p.m. Breakroom"
+  ],
+  "currentJobOpenings": [
+    {
+      "id": "opening-1782845531606-owkvmf",
+      "title": "Saw Operator",
+      "department": "Production",
+      "location": "Springfield",
+      "shift": "1st",
+      "summary": "Doing Steel is looking for a 1st shift saw operator.",
+      "applyInstructions": "Respond to this listing."
+    }
+  ],
+  "employeeResources": [
+    {
+      "id": "resource-1782394418601-abtbn4",
+      "type": "link",
+      "text": "Doing Steel Company Website",
+      "url": "https://www.doingsteel.com/",
+      "fileName": ""
+    }
+  ],
+  "anniversaryEntries": [],
+  "emergencyContacts": [
+    {
+      "label": "Mike Jones",
+      "value": "(417) 447-1038"
+    }
+  ],
+  "adminNotifications": [],
+  "employeeMessages": []
+}

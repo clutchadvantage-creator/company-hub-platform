@@ -1,0 +1,130 @@
+[
+  {
+    "id": "log-768673032c33",
+    "actorName": "Seth Lumley",
+    "action": "Signed in to the admin workspace",
+    "category": "Authentication",
+    "details": "Admin access granted with the current company password.",
+    "occurredAt": "2026-06-22T14:54:26"
+  },
+  {
+    "id": "log-a52c41085524",
+    "actorName": "Seth Lumley",
+    "action": "Holiday calendar updated",
+    "category": "Tools",
+    "details": "Added holiday entry for New Years.",
+    "occurredAt": "2026-06-22T14:21:35"
+  },
+  {
+    "id": "log-a21aca10e461",
+    "actorName": "Seth Lumley",
+    "action": "Holiday calendar updated",
+    "category": "Tools",
+    "details": "Added holiday entry for Christmas Day.",
+    "occurredAt": "2026-06-22T14:20:09"
+  },
+  {
+    "id": "log-ae33a0ac08bd",
+    "actorName": "Seth Lumley",
+    "action": "Holiday calendar updated",
+    "category": "Tools",
+    "details": "Deleted holiday entry for holidays-504aea950174.",
+    "occurredAt": "2026-06-22T14:19:35"
+  },
+  {
+    "id": "log-904af826627f",
+    "actorName": "Seth Lumley",
+    "action": "Holiday calendar updated",
+    "category": "Tools",
+    "details": "Added holiday entry for holidays-504aea950174.",
+    "occurredAt": "2026-06-22T14:19:21"
+  },
+  {
+    "id": "log-b83575cb9b12",
+    "actorName": "Seth Lumley",
+    "action": "Holiday calendar updated",
+    "category": "Tools",
+    "details": "Added holiday entry for Christmas Eve.",
+    "occurredAt": "2026-06-22T14:19:12"
+  },
+  {
+    "id": "log-c19199e42b21",
+    "actorName": "Seth Lumley",
+    "action": "Holiday calendar updated",
+    "category": "Tools",
+    "details": "Added holiday entry for July 4th.",
+    "occurredAt": "2026-06-22T14:18:16"
+  },
+  {
+    "id": "log-ae6b175e94c4",
+    "actorName": "Seth Lumley",
+    "action": "Maintenance Request #2 moved to In Review",
+    "category": "Requests",
+    "details": "Previous status: New",
+    "occurredAt": "2026-06-22T12:42:55"
+  },
+  {
+    "id": "log-c66e68fa1e73",
+    "actorName": "Seth Lumley",
+    "action": "Maintenance Request #2 acknowledged",
+    "category": "Requests",
+    "details": "The request was acknowledged without changing its workflow status.",
+    "occurredAt": "2026-06-22T11:59:52"
+  },
+  {
+    "id": "log-c9ddd2a062d8",
+    "actorName": "Seth Lumley",
+    "action": "Maintenance Request submitted",
+    "category": "Forms",
+    "details": "Submission #2 was created under Maintenance.",
+    "occurredAt": "2026-06-22T11:59:24"
+  },
+  {
+    "id": "log-f177b3ce6823",
+    "actorName": "Seth Lumley",
+    "action": "Time Off Request #1 acknowledged",
+    "category": "Requests",
+    "details": "The request was acknowledged without changing its workflow status.",
+    "occurredAt": "2026-06-22T11:56:06"
+  },
+  {
+    "id": "log-4e791590fec9",
+    "actorName": "Seth Lumley",
+    "action": "Time Off Request #1 moved to Completed",
+    "category": "Requests",
+    "details": "Previous status: New",
+    "occurredAt": "2026-06-22T11:38:41"
+  },
+  {
+    "id": "log-5bacba9528a7",
+    "actorName": "Seth Lumley",
+    "action": "Time Off Request #1 edited and re-saved",
+    "category": "Requests",
+    "details": "Submission record was reviewed and saved again.",
+    "occurredAt": "2026-06-22T11:38:20"
+  },
+  {
+    "id": "log-cdea126fbf5a",
+    "actorName": "Seth Lumley",
+    "action": "Signed in to the admin workspace",
+    "category": "Authentication",
+    "details": "Admin access granted with the current company password.",
+    "occurredAt": "2026-06-22T11:35:16"
+  },
+  {
+    "id": "log-4d1f4f6b76f1",
+    "actorName": "John Peabody",
+    "action": "Time Off Request submitted",
+    "category": "Forms",
+    "details": "Submission #1 was created under Human Resources.",
+    "occurredAt": "2026-06-22T11:34:59"
+  },
+  {
+    "id": "log-80b75b7d1e30",
+    "actorName": "Seth Lumley",
+    "action": "Signed in to the admin workspace",
+    "category": "Authentication",
+    "details": "Admin access granted with the current company password.",
+    "occurredAt": "2026-06-22T11:16:59"
+  }
+]

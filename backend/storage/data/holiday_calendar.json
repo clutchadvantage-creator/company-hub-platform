@@ -1,0 +1,34 @@
+[
+  {
+    "id": "holidays-1c11cef911cd",
+    "updatedAt": "2026-06-22T14:18:16",
+    "createdAt": "2026-06-22T14:18:16",
+    "holidayName": "July 4th",
+    "date": "2026-07-04",
+    "notes": "Happy July 4th Everyone!"
+  },
+  {
+    "id": "holidays-496d778d6258",
+    "updatedAt": "2026-06-22T14:19:12",
+    "createdAt": "2026-06-22T14:19:12",
+    "holidayName": "Christmas Eve",
+    "date": "2026-12-24",
+    "notes": "Merry Christmas!"
+  },
+  {
+    "id": "holidays-e447a2a3ba40",
+    "updatedAt": "2026-06-22T14:20:09",
+    "createdAt": "2026-06-22T14:20:09",
+    "holidayName": "Christmas Day",
+    "date": "2026-12-25",
+    "notes": "Merry Christmas!"
+  },
+  {
+    "id": "holidays-92798a003158",
+    "updatedAt": "2026-06-22T14:21:35",
+    "createdAt": "2026-06-22T14:21:35",
+    "holidayName": "New Years",
+    "date": "2027-01-01",
+    "notes": "~Happy New Years Team!~"
+  }
+]

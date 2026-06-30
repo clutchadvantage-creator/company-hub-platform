@@ -1,0 +1,24 @@
+[
+  {
+    "id": "department-document-f4d272e1764b",
+    "title": "Arc Writer Torch Prints",
+    "department": "Maintenance",
+    "description": "This PDF is the Arc Writer torch parts and schematics.",
+    "filePath": "uploads/department_documents/20260625161751-TB_880170-fcc7955e.pdf",
+    "storedFileName": "20260625161751-TB_880170-fcc7955e.pdf",
+    "originalFileName": "TB_880170.pdf",
+    "createdAt": "2026-06-25T16:17:51",
+    "updatedAt": "2026-06-25T16:17:51"
+  },
+  {
+    "id": "department-document-5190ea6c1ce9",
+    "title": "Arc Writter Plasma Machine",
+    "department": "Maintenance",
+    "description": "This is the booklet on the plasma Arc Writter for the Peddinghaus Peddiwritter.",
+    "filePath": "uploads/department_documents/20260625161524-IM_802520r7-5d20873f.pdf",
+    "storedFileName": "20260625161524-IM_802520r7-5d20873f.pdf",
+    "originalFileName": "IM_802520r7.pdf",
+    "createdAt": "2026-06-25T16:15:24",
+    "updatedAt": "2026-06-25T16:15:24"
+  }
+]

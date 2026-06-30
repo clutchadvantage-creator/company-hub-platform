@@ -1,0 +1,76 @@
+# ===========================
+# Environment / Secrets
+# ===========================
+
+.env
+.env.*
+!.env.example
+
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# ===========================
+# Python
+# ===========================
+
+backend/.venv/
+.venv/
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===========================
+# Node
+# ===========================
+
+node_modules/
+
+dist/
+dist-ssr/
+
+# ===========================
+# Runtime Storage
+# ===========================
+
+backend/storage/uploads/
+backend/storage/backups/
+
+# Keep JSON data (application data)
+# Ignore generated backup archives
+backend/storage/backups/*.zip
+
+# ===========================
+# Logs
+# ===========================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===========================
+# Local IDE Files
+# ===========================
+
+.vscode/*
+!.vscode/extensions.json
+
+.idea/
+
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+.DS_Store
+
+# ===========================
+# OS
+# ===========================
+
+Thumbs.db
+Desktop.ini

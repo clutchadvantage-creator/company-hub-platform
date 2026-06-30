@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ppe-matrix-9317aeb144b3",
+    "updatedAt": "2026-06-30T12:48:10",
+    "createdAt": "2026-06-30T12:48:10",
+    "task": "Fabrication",
+    "requiredPPE": "Safety Glasses",
+    "notes": "Worn at ALL TIMES! No Exceptions."
+  },
+  {
+    "id": "ppe-matrix-a636795a2b7e",
+    "updatedAt": "2026-06-30T12:49:05",
+    "createdAt": "2026-06-30T12:49:05",
+    "task": "Fabrication",
+    "requiredPPE": "Face Shields",
+    "notes": "Must be used when grinding/cutting."
+  }
+]

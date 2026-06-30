@@ -1,0 +1,26 @@
+{
+  "profileId": "doing-steel-profile",
+  "profile": {
+    "id": "doing-steel-profile",
+    "profileName": "Doing Steel",
+    "companyName": "Doing Steel",
+    "appName": "Internal Hub",
+    "logoPath": "profile-assets/doing-steel-logo.png",
+    "backgroundImagePath": "profile-assets/doing-steel-diamondplate.jpg",
+    "primaryColor": "#0b0b0b",
+    "secondaryColor": "#ffffff",
+    "accentColor": "#dc2626",
+    "warningColor": "#facc15",
+    "backgroundColor": "#0a0a0a",
+    "panelColor": "rgba(15,15,15,0.96)",
+    "textColor": "#ffffff",
+    "createdAt": "2026-06-30T09:12:46",
+    "updatedAt": "2026-06-30T09:43:40",
+    "sparkPrimaryColor": "#ff0000",
+    "sparkSecondaryColor": "#ffae00",
+    "sparkTertiaryColor": "#fff71a",
+    "backgroundOverlayStartColor": "#db0000",
+    "backgroundOverlayEndColor": "#999999"
+  },
+  "updatedAt": "2026-06-30T14:35:36"
+}
